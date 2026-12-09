@@ -1,0 +1,22 @@
+{
+  "categorical": [
+    "provider",
+    "code",
+    "channel",
+    "extension",
+    "path_root"
+  ],
+  "numeric": [
+    "has_executable",
+    "path_depth",
+    "path_length",
+    "is_unc"
+  ],
+  "missing_category": "<missing>; unknown one-hot all zero",
+  "missing_executable": "empty path and zero numeric values",
+  "sparse_zero_handling": "omitted CSR entries are XGBoost missing",
+  "fit_split": "train",
+  "text": [],
+  "word_character_prefix": 4096,
+  "tfidf_sample_cap": 50000
+}

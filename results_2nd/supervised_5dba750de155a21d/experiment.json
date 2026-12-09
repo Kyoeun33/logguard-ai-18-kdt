@@ -1,0 +1,62 @@
+{
+  "id": "supervised_5dba750de155a21d",
+  "config": {
+    "prepared": "artifacts/run_3d48891afe9335a6",
+    "output": "results_2nd",
+    "seed": 42,
+    "ratios": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "episode_gap_hours": 6,
+    "min_attack_events": 10,
+    "duckdb_memory": "4GB",
+    "threads": 4,
+    "rounds": 100,
+    "max_bin": 64,
+    "feature_batch": 8192,
+    "tfidf_fit_rows": 50000,
+    "word_features": 8192,
+    "char_features": 8192,
+    "false_alerts_per_day": 1,
+    "gap_seconds": 300,
+    "securebert": {
+      "id": "cisco-ai/SecureBERT2.0-base",
+      "revision": "b9f07b86d393e096f6d7376d2917fc880d3d3897",
+      "epochs": 3,
+      "max_length": 128,
+      "batch": 16,
+      "eval_batch": 64,
+      "accumulation": 4,
+      "learning_rate": 2e-05
+    }
+  },
+  "phase1": {
+    "inventory.json": "c43dcf26cbe1b0cb01d6e597760505debaab4cc35e7304e0941e34485ff88aad",
+    "data_quality_report.json": "48163b0e7f82cae39abc02ce4ff9fbaaa3adf15fc8141c29986c5a3ffd975817",
+    "label_matching_report.json": "610bba8081222291d4c3fe2620258f720d68e35230a65bf2e90a0462f1c8cf93",
+    "experiment_config.json": "3d48891afe9335a63a9edb58c4da4b29cd768e36d7937034304535361520061a"
+  },
+  "code": {
+    "_20_audit_and_groups.py": "1210391b8a8fc4f4332f4bc40ad63bb4b05aa3f245c557342ec7aa4cc0991f93",
+    "_21_prepare_splits.py": "6c8f7b95e06d0b13f8885fb070c101d4b9a9c5c3fded823e9e1c4c5eed9a76b2",
+    "_22_build_features.py": "9839c59e85469cc101df6de98091b3a50c53bc8c6cf714053cfe83ef2435fad9",
+    "_23_train_xgboost.py": "8e5dbfab44ea817454fd1552198be34df1a50015846e376dc8ae50e5c7942a20",
+    "_24_train_tfidf_xgboost.py": "e0ba48cf59fb06e91e94c13cc8dee83e226a8c295f4bc14e59f25767100bc168",
+    "_25_train_securebert.py": "e0a378d5242983458bffc3c33c0a8e126e8f22cc4998b559899239c4208c25bb",
+    "_26_evaluate.py": "680931bd3a6565708c225923bb851a9f819ad70b189a4ebb04ceeb901e813773",
+    "_27_run.py": "38a1ee4394609cd3482f72d9f783e211a58c509c677a15bc6e42ea0fc7ca1b58"
+  },
+  "versions": {
+    "duckdb": "2.0.1",
+    "pyarrow": "26.0.1",
+    "pandas": "2.3.3",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "torch": "2.15.0+cu132",
+    "transformers": "4.57.6"
+  }
+}

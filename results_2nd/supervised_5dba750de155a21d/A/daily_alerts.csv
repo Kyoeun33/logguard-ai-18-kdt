@@ -1,0 +1,5 @@
+host,day,alerts,false_alerts,date
+client2,20094,12,10,2025-01-06
+client1,20094,2,2,2025-01-06
+client2,20101,3,3,2025-01-13
+client1,20101,1,0,2025-01-13

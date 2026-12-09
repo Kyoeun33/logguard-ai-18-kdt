@@ -1,0 +1,15 @@
+{
+  "prepared": "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\artifacts\\run_3d48891afe9335a6",
+  "period": [
+    "2025-01-06T00:00:00+00:00",
+    "2025-01-20T00:00:00+00:00"
+  ],
+  "label_key_rates": {
+    "1": 1.0,
+    "2": 1.0
+  },
+  "exact_json_matches": 10593,
+  "duplicate_rows_removed_phase1": 89246,
+  "groups": "Both hosts per UTC date; merge dates linked by class 1/2 process/parent identity or cross-date attack proximity",
+  "official_execution_id_available": false
+}
