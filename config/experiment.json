@@ -1,0 +1,21 @@
+{
+  "raw": "data/daily_winlogbeat",
+  "labels": "data/system_labels",
+  "cache": "artifacts",
+  "results": "results",
+  "workers": 8,
+  "settings": {
+    "start": "2024-12-23T00:00:00+00:00",
+    "seed": 42,
+    "window": 20,
+    "stride": 1,
+    "dim": 32,
+    "batch": 256,
+    "epochs": 10,
+    "patience": 2,
+    "lr": 0.001,
+    "gap_seconds": 300,
+    "false_alerts_per_day": 1,
+    "sample_per_group": 256
+  }
+}

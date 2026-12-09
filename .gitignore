@@ -1,0 +1,43 @@
+# Python 가상환경 및 캐시
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 원본 데이터, 전처리 캐시, 모델 및 평가 산출물
+/data/
+/artifacts/
+/results/
+/results_2nd/
+
+# 로컬 IDE 및 Notebook 임시 파일
+.idea/
+.ipynb_checkpoints/
+
+# 환경변수와 개인 인증 파일
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 로그 및 임시 파일
+*.log
+*.tmp
+*.partial
+
+# 운영체제 생성 파일
+.DS_Store
+Thumbs.db
+desktop.ini

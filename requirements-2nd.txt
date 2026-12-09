@@ -1,0 +1,4 @@
+-r requirements.txt
+xgboost>=3.0,<4
+transformers>=4.57,<5
+safetensors>=0.5

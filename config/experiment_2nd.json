@@ -1,0 +1,32 @@
+{
+  "prepared": "artifacts/run_3d48891afe9335a6",
+  "output": "results_2nd",
+  "seed": 42,
+  "ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "episode_gap_hours": 6,
+  "min_attack_events": 10,
+  "duckdb_memory": "4GB",
+  "threads": 4,
+  "rounds": 100,
+  "max_bin": 64,
+  "feature_batch": 8192,
+  "tfidf_fit_rows": 50000,
+  "word_features": 8192,
+  "char_features": 8192,
+  "false_alerts_per_day": 1,
+  "gap_seconds": 300,
+  "securebert": {
+    "id": "cisco-ai/SecureBERT2.0-base",
+    "revision": "b9f07b86d393e096f6d7376d2917fc880d3d3897",
+    "epochs": 3,
+    "max_length": 128,
+    "batch": 16,
+    "eval_batch": 64,
+    "accumulation": 4,
+    "learning_rate": 0.00002
+  }
+}
