@@ -1,0 +1,22 @@
+[
+  {
+    "technique": "T1053.005",
+    "scenario": "Atomic Test #1 - Scheduled Task Startup Script",
+    "source": "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1053_005_malicious_logs(GT).txt"
+  },
+  {
+    "technique": "T1053.005",
+    "scenario": "Atomic Test #2 - Scheduled task Local",
+    "source": "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1053_005_malicious_logs(GT).txt"
+  },
+  {
+    "technique": "T1053.005",
+    "scenario": "Atomic Test #11 - Scheduled Task Persistence via CompMgmt.msc",
+    "source": "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1053_005_malicious_logs(GT).txt"
+  },
+  {
+    "technique": "T1053.005",
+    "scenario": "Atomic Test #12 - Scheduled Task Persistence via Eventviewer.msc",
+    "source": "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1053_005_malicious_logs(GT).txt"
+  }
+]

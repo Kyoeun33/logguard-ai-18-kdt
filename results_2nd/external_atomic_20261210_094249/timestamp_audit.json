@@ -1,0 +1,9 @@
+{
+  "matched_annotations_checked": 93,
+  "all_timestamps_consistent": true,
+  "ground_truth_display_utc_offset_hours": 8,
+  "event_time_comparison_precision": "seconds",
+  "offset_counts_seconds": {
+    "28800.0": 93
+  }
+}

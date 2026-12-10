@@ -1,0 +1,65 @@
+{
+  "created_at": "2026-12-10T00:43:08.918612+00:00",
+  "model_run": "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\results_2nd\\supervised_5dba750de155a21d",
+  "input_root": "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth",
+  "annotation_count": 99,
+  "matched_annotations": 93,
+  "unmatched_annotations": 6,
+  "unique_matched_attack_events": 92,
+  "tests_marked_not_found": 4,
+  "models": {
+    "A": {
+      "TP": 92,
+      "FN": 0,
+      "recall": 1.0,
+      "threshold": 0.0328950360417366,
+      "best_round": 26,
+      "score_min": 0.035897839814424515,
+      "score_max": 0.8567934632301331,
+      "annotation_TP": 93,
+      "annotation_count": 93,
+      "zero_feature_rows": 0
+    },
+    "B": {
+      "TP": 80,
+      "FN": 12,
+      "recall": 0.8695652173913043,
+      "threshold": 0.3658340871334076,
+      "best_round": 3,
+      "score_min": 0.3629454970359802,
+      "score_max": 0.6324785351753235,
+      "annotation_TP": 80,
+      "annotation_count": 93,
+      "zero_feature_rows": 0
+    }
+  },
+  "scope": "Explicitly annotated attacks matched to original EVTX; all other events remain unlabeled",
+  "message_source": "Rendered event Message from GT text; structural fields, Image and CommandLine from EVTX",
+  "unavailable_metrics": [
+    "precision",
+    "F1",
+    "FPR",
+    "ROC_AUC",
+    "AP"
+  ],
+  "input_hashes": {
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1021_002_malicious_logs(GT).txt": "33a0fa602ff7fd93557b9ae6c358c0230029a1ec6666b09a95bb08f252f3c523",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1041_malicious_logs(GT).txt": "865ea5bf7197199c5dab861ff774b6b10c6d41fef9ed1793db5e994c38ee9c84",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1053_005_malicious_logs(GT).txt": "c636ab946ba816ea0182dae3cbb959d2df8ad4605b06307246c7b9be2e0bb65e",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1055_012_malicious_logs(GT).txt": "5b92db7f999f8624472e179affac4dcb4dc61393a02b16ee1351085f4d845de2",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1071_001_malicious_logs(GT).txt": "e89d98839dcad4acbf9473e4521cb23e1afceac849fbb26fe9ef21663f9f1f62",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1112_malicious_logs(GT).txt": "b62edb771f5a64b11ca2de4158c973c05ec44da70ff1189f9ffa22e0b538f4c2",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1195_malicious_logs(GT).txt": "7a6a9bbcd9d5149913907d7e35392f67f325b0a1923e0a42c4822a9433455509",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1197_malicious_logs(GT).txt": "efbd9d6f88fbb625db8eaabd1bcf40eb81b9eaa0e25cbad0efb07ff1b8a25591",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1490_malicious_logs(GT).txt": "50016d46b25576a046e1de971bce373934d73dfaa65b2cb17a22033a75961194",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1555_malicious_logs(GT).txt": "03c7e476a20e37a1d3ba55e369fe7972626f77a75defb03c1d67fdea8a4888b4",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1557_001_malicious_logs(GT).txt": "53458fc16045a329f4389819a1c682353403544a61acce22109fee1486c471c4",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1592_001_malicious_logs(GT).txt": "9c9a3594e6b922ceab2fb9324143e53463d9e894defe3618adc7477dc3aa4150",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\out_data\\Simulated-Atomic-Test-with-Ground-Truth\\TTP_malicious_logs(Ground-Truth)\\T1615_malicious_logs(GT).txt": "8b318d8828f201eeaf5f41338bbad5130c24f1705ef3f57a8f1beb17c59f1c61"
+  },
+  "script_hashes": {
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\stage2\\_30_validate_external.py": "9c6fa8d02e866471d2f3d9a4448afd2528678da99b8009b95525c0d6eefa1d07",
+    "C:\\Users\\Win11Pro\\Documents\\18_kdt_팀프로젝트_6차~1214\\stage2\\_export_external_evtx.ps1": "6c0910ba399cc7807bc6744238497197861b8aca9d781aa7bd5dacae1a60bc7d"
+  },
+  "original_results_unchanged": true
+}

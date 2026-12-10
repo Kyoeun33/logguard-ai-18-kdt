@@ -12,6 +12,7 @@ htmlcov/
 
 # 원본 데이터, 전처리 캐시, 모델 및 평가 산출물
 /data/
+/out_data/
 /artifacts/
 /results/
 # 2차 결과는 요약 보고서와 소형 모델 파일만 공유
@@ -38,6 +39,9 @@ htmlcov/
 !/results_2nd/supervised_*/*/alerts.parquet
 !/results_2nd/supervised_*/*/model.ubj
 !/results_2nd/supervised_*/*/features.joblib
+
+# 완료된 외부 공격 검증 결과
+!/results_2nd/external_atomic_20261210_094249/
 
 # 로컬 IDE 및 Notebook 임시 파일
 .idea/
